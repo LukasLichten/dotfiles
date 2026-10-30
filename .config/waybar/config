@@ -102,7 +102,7 @@
 		},
 		"scroll-step": 5,
 		"on-click": "pamixer -t",
-		"on-click-right": "hyprctl dispatch exec pavucontrol"
+		"on-click-right": "hyprctl dispatch \"hl.dsp.exec_cmd('pavucontrol')\""
 	},
 	"backlight": {
 		// "device": "acpi_video1",
