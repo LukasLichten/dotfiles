@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Start Gaming PC
+GenericName=WOL
+Comment=Send wake-on-LAN magic packet to 18:c0:4d:61:88:69
+Exec=/usr/bin/wakeonlan 18:c0:4d:61:88:69
+Icon=network-wired
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=false
+Tags=WakeOnLAN;wakeonlan;start

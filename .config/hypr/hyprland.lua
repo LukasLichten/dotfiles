@@ -481,7 +481,7 @@ hl.window_rule({
 
 -- Inhibiting Idle when using OBS
 hl.window_rule({
-	name = "structorizer-tile",
+	name = "obs-studio-inhibt-idle",
 	match = {
 		class = "com.obsproject.Studio",
 	},
